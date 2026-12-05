@@ -2,7 +2,7 @@
   "general": {
     "displayZOffsetStandby": true,
     "displayCancelPrint": true,
-    "printername": "VoronOS"
+    "printername": "RatOS"
   },
   "control": {
     "extruder": {
@@ -221,7 +221,7 @@
       "80a09b03-74ed-4256-a255-4075dfd7e92b": {
         "name": "Chamber",
         "color": "custom",
-        "colorCustom": "#e02a31",
+        "colorCustom": "#84cc16",
         "showInStandby": false,
         "showInPause": false,
         "showInPrinting": false,
